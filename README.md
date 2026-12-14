@@ -179,7 +179,7 @@ The visual direction emphasizes calm, focused healthcare experiences, a clear hi
 | Ink | `#102A2E` |
 | Background | `#F4F7F6` |
 | Success / Warning / Error | `#18794E` / `#E59A1C` / `#B42332` |
-| Typography | Plus Jakarta Sans (English), Cairo (Arabic) |
+| Typography | Roboto (English), IBM PLEX SANS Arabic (Arabic) |
 | Layout | 8-point grid, 20 px mobile margins |
 | Mobile frame | 390 × 844 px |
 | Desktop reference width | 1440 px |

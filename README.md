@@ -291,7 +291,6 @@ These are reported **prototype/design QA findings**, not production performance 
 | 03 | Clara Saed |
 | 04 | Eman Elnady |
 | 05 | [Mostafa Sherif](https://github.com/mstfyshryfnhlh-debug)|
-| 06 | Menna Ashour |
 
 **Instructor:** Ahmed Aboziada
 
